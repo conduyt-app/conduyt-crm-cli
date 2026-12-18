@@ -6,7 +6,6 @@ Full coverage of the Conduyt CRM API with a local SQLite store, offline search, 
 
 Learn more at [Conduyt CRM](https://conduyt.app).
 
-Created by [@ptaramona](https://github.com/ptaramona) (Paul Taramona).
 
 ## Install
 
